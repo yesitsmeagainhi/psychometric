@@ -1,0 +1,12 @@
+{
+    "name": "career-quiz-test",
+    "version": "1.0.0",
+    "description": "Simple career quiz test app",
+    "scripts": {
+        "start": "npx serve .",
+        "dev": "npx serve ."
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}

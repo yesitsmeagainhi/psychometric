@@ -4,11 +4,11 @@ const root = document.getElementById("root");
 const restartBtn = document.getElementById("restartBtn");
 
 const SCALE = [
-  { value: 1, label: "Strongly Disagree" },
-  { value: 2, label: "Disagree" },
-  { value: 3, label: "Neutral" },
-  { value: 4, label: "Agree" },
-  { value: 5, label: "Strongly Agree" },
+  { value: 1, label: "No Way", emoji: "😠" },
+  { value: 2, label: "Nope", emoji: "🙁" },
+  { value: 3, label: "Meh", emoji: "😐" },
+  { value: 4, label: "Yeah", emoji: "🙂" },
+  { value: 5, label: "Love it!", emoji: "🤩" },
 ];
 
 const TAGS = {
@@ -221,7 +221,7 @@ function renderQuestion() {
     <div class="scale" id="scale">
       ${SCALE.map(s => `
         <div class="choice ${selected === s.value ? "selected" : ""}" data-v="${s.value}">
-          <b>${s.value}</b>
+          <div class="emoji">${s.emoji}</div>
           <small>${s.label}</small>
         </div>
       `).join("")}
